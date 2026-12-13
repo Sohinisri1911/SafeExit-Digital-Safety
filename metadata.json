@@ -1,0 +1,6 @@
+{
+  "name": "SafeExit",
+  "description": "SafeExit — Human-centered digital safety platform to detect and remove digital surveillance and account access from ex-partners, designed for low-literacy users.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
